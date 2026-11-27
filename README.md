@@ -1,21 +1,80 @@
-# 💫 About Me:
-👋 Frontend Developer | Next.js, React, TypeScript, Tailwind CSS | Passionate about crafting seamless web experiences.
+<div align="left">
 
+# Nitish Mahawar
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nitish-mahawar) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nitish-mahawar) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/nitishmahawar7) 
+**Full Stack Engineer** — TypeScript, React, Next.js, Node.js, PostgreSQL & AI Applications  
+<sub>Jaipur, India (Remote · Global) &nbsp;·&nbsp; Previously at <strong>Metadee AI</strong> &nbsp;·&nbsp; Open to full-time &amp; contract roles</sub>
 
-# 💻 Tech Stack:
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=nitishmahawar&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=nitishmahawar&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=nitishmahawar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br />
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=nitishmahawar&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<a href="https://nitishmahawar.dev">
+  <img src="https://img.shields.io/badge/Portfolio-nitishmahawar.dev-0F172A?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/nitish-mahawar">
+  <img src="https://img.shields.io/badge/LinkedIn-nitish--mahawar-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+</a>
+<a href="https://x.com/nitishmahawar7">
+  <img src="https://img.shields.io/badge/X-@YOUR__X__HANDLE-0F172A?style=flat-square&logo=x&logoColor=38BDF8" alt="X" />
+</a>
+<a href="mailto:nitishmahawar112@gmail.com">
+  <img src="https://img.shields.io/badge/Email-nitishmahawar112@gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Email" />
+</a>
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=nitishmahawar&icon=8&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About
+
+Full Stack Engineer with **3+ years** of experience shipping production SaaS web apps end-to-end—from relational schemas, auth/RBAC, and subscription billing to responsive UIs (`Lighthouse 60 → 90+`) and production LLM features powered by OpenAI and Anthropic APIs.
+
+- **Currently:** Building AI-native web tools, taking on select full-stack/MVP contract sprints, and exploring full-time engineering roles.
+- **Off-screen:** PC gaming and tinkering with clean developer tooling.
+
+---
+
+### Featured Builds
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://chalk-gules.vercel.app/"><strong>Chalk — AI Whiteboard Tutor</strong></a><br />
+      <sub>Visual AI lessons with synced diagrams &amp; narration</sub>
+      <br /><br />
+      Turns any topic into a short visual lesson—watch progressive diagrams draw alongside spoken narration, scrub the lesson timeline, and ask contextual follow-up questions with saved account progress.
+      <br /><br />
+      <a href="https://chalk-gules.vercel.app/">Live Demo ↗</a> &nbsp;·&nbsp;
+      <a href="https://github.com/nitishmahawar/chalk">Source Code ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://linkdrop.nitishmahawar.dev/"><strong>Linkdrop — Bookmark Manager</strong></a><br />
+      <sub>TanStack Start · TypeScript · Tailwind CSS</sub>
+      <br /><br />
+      Full-stack bookmark manager with automated URL metadata fetching, custom categories, and tag-based filtering—built with end-to-end client-server type safety across desktop and mobile.
+      <br /><br />
+      <a href="https://linkdrop.nitishmahawar.dev/">Live Demo ↗</a> &nbsp;·&nbsp;
+      <a href="https://github.com/nitishmahawar/Linkdrop">Source Code ↗</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Core Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend** | TypeScript, React, Next.js, TanStack Start, Tailwind CSS, React Query, Zustand, shadcn/ui |
+| **Backend & Data** | Node.js, Express.js, REST APIs, Type-Safe RPC, PostgreSQL, SQLite, Prisma, Drizzle, Redis, MongoDB |
+| **AI & Auth** | OpenAI API, Anthropic API, MCP Integrations, JWT/OAuth, NextAuth, RBAC, Billing Workflows |
+| **Testing & Cloud** | Vitest, Jest, React Testing Library, Vercel, AWS, Cloudflare, Render, Git & GitHub |
+
+<br />
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,postgres,prisma,redis,mongodb,aws,vercel,cloudflare,vitest,git,figma&perline=8" alt="Tech Stack Icons" />
+</div>
+
+---
+
+<sub>Have a full-stack role or a SaaS/AI MVP you want shipped fast? Reach out at <a href="mailto:nitishmahawar112@gmail.com">nitishmahawar112@gmail.com</a>.</sub>
