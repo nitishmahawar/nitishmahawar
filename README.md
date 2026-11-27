@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-nitish--mahawar-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
 </a>
 <a href="https://x.com/nitishmahawar7">
-  <img src="https://img.shields.io/badge/X-@nitishmahawar7?style=flat-square&logo=x&logoColor=38BDF8" alt="X" />
+  <img src="https://img.shields.io/badge/X-@nitishmahawar7-0F172A?style=flat-square&logo=x&logoColor=38BDF8" alt="X" />
 </a>
 <a href="mailto:nitishmahawar112@gmail.com">
   <img src="https://img.shields.io/badge/Email-nitishmahawar112@gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Email" />
